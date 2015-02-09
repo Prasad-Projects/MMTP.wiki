@@ -15,6 +15,6 @@ An implementation of trip planner on Hadoop using HBase and Memcached, along wit
 ### Technologies used :
 IFML, UML to design use case and class diagrams HTML CSS JavaScript to implement the front end PHP and MySQL to implement back end
 
-A### lgorithms in the backgend:
+### Algorithms in the backgend:
 Multi criterion optmization Algorithms
  
