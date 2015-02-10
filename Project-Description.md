@@ -10,7 +10,7 @@ An implementation of trip planner on Hadoop using HBase and Memcached, along wit
 
 ## Implementation details
 
-### Software Architecture: MVC
+### Software Architecture: Model-View-Presenter
 
 ### Technologies used :
 IFML, UML to design use case and class diagrams HTML CSS JavaScript to implement the front end PHP and MySQL to implement back end
