@@ -1,10 +1,17 @@
-### Week 1-2 progress:  
+### Week 1-2:  
 * Documents like description pages, wiki, requirement specifications are ready to aid the implementation of trip planner
-* Still learning how to design the software architectural pattern on IFML.
+* Still learning how to design the software architectural pattern on IFML
 * A rough draft of class diagrams is ready for the implementation of the Model part in the application
 
 ***
 
-### Week 3-4 progress:
+### Week 3-4:
 * Done reading papers on software architectural patterns 
 * Class and use diagrams for the application are ready 
+
+***
+
+### Week 5: 
+* Designed schema for the database and transfered all the data from CSV into the database
+* Made front end wireframes, architectural diagrams, and interaction flow diagrams
+* Started developing the backend code for the application
