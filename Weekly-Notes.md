@@ -5,3 +5,5 @@ Week 2: Prepared an outline of the project which included the aim, background of
 Week 3 : Created necessary documents that will aid the implementation and deployment of the application and rough draft of the class and use case diagram for the application
 
 Week 4: Read papers on software architectural designs and wireframed use case diagram for the application and class diagram for the model part of the application
+
+Week 5: Made front end wireframes, interaction flow diagrams, software architecture diagram, and class diagram. Along with it wrote the app backend code to connect to database and compute results using weighted sum approach
