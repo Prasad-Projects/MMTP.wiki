@@ -15,3 +15,10 @@
 * Designed schema for the database and transfered all the data from CSV into the database
 * Made front end wireframes, architectural diagrams, and interaction flow diagrams
 * Started developing the backend code for the application
+
+***
+
+### Week 6: 
+* Developed the front end of the application
+* Integrated view with model and presenter of the application
+* Hosted application on mmtp.4rog.in
