@@ -9,3 +9,5 @@ Week 4: Read papers on software architectural designs and wireframed use case di
 Week 5: Made front end wireframes, interaction flow diagrams, software architecture diagram, and class diagram. Along with it wrote the app backend code to connect to database and compute results using weighted sum approach
 
 Week 6: Developed the front end of the application and integrated it with model and presenter of the application. Application is deployed and hosted on mmtp.4rog.in
+
+Week 7: Processed the flight data to convert it from txt to sql, introduce costs and type variations. Cost was introduced using the static price calculation logic by Indian Aviation which takes into account distance between two cities and the services provided by the airline operator. Distance between two cities was found by making a REST call to Google Distance Matrix API which gives result in JSON format and calculated the cost and stored it in the airline sql file. Incorporated the airline option in the app. 
