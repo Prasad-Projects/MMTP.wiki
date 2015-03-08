@@ -22,3 +22,12 @@
 * Developed the front end of the application
 * Integrated view with model and presenter of the application
 * Hosted application on mmtp.4rog.in
+
+***
+
+### Week 7:
+* Pre processed the flight data and converted to mysql format
+* Introduced cost and duration in the flight data
+* Incorporated flight option in the app and integrated the flight data to it
+
+
