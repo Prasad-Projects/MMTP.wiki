@@ -30,4 +30,21 @@
 * Introduced cost and duration in the flight data
 * Incorporated flight option in the app and integrated the flight data to it
 
+***
+
+### Week 8-10:
+* Pre processed the railway data and converted to mysql format
+* Introduced cost in the train data
+
+***
+
+### Week 11:
+* Incorporated railway option in the app and integrated the railway data to it
+
+***
+
+### Week 12-13:
+* Pushed the newly incorporated features onto the cloud space where application prototype is hosted
+* Checked if the git repository for the application has proper documentation
+* Prepared a report on the work 
 
