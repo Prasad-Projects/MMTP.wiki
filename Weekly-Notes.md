@@ -11,3 +11,10 @@ Week 5: Made front end wireframes, interaction flow diagrams, software architect
 Week 6: Developed the front end of the application and integrated it with model and presenter of the application. Application is deployed and hosted on mmtp.4rog.in
 
 Week 7: Processed the flight data to convert it from txt to sql, introduce costs and type variations. Cost was introduced using the static price calculation logic by Indian Aviation which takes into account distance between two cities and the services provided by the airline operator. Distance between two cities was found by making a REST call to Google Distance Matrix API which gives result in JSON format and calculated the cost and stored it in the airline sql file. Incorporated the airline option in the app. 
+
+Week 8 - 10: Pre processed the railway data and converted to mysql format. Railway data was not in standard format of bus or air data. It had multiple tables with foreign key relations which had to be dealt with to bring it in the standard format. Introduced cost in the train data.
+
+Week 11: Incorporated railway option in the app and integrated the railway data to it.
+
+Week 12-13:Pushed the newly incorporated features onto the cloud space where application prototype is hosted. Checked if the git repository for the application has proper documentation. Prepared a report on the work
+
