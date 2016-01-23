@@ -12,4 +12,4 @@
 3. Convert t-CSA algorithm to multi-criterion version (not to be done by Sushrut)   
 4. Convert the London MTA GTFS data into CSA compatible input format   
 5. Scraping for relevant data of trains delay information and railway track information   
-
+6. Setup running instance on a machine in A-200 lab.(not to be done by Sushrut)   
