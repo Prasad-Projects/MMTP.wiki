@@ -1,23 +1,15 @@
-### Plan of Work
+### Plan of Work ###
 
-**Duration for the project: January 15 - May 10**
+####22.01.2015####
+1. Create a table of travel information for **nearby stations**. The table can be in the following format.   
+  station1,station2,distance(km),travel time by bus/car/walk in 3 columns  
+  The list of train stations is available in sql format at: https://github.com/prasadtalasila/MMTP/blob/master/Main/Database/train_dump_data/trainInfo.sql. The information is in the table named **StationInfo**  
+   The names of airports are available in: https://github.com/prasadtalasila/MMTP/blob/master/Database/airline.sql. The information is in columns _src_ and _dst_.   
+   The names of bus stops are available in:   
+   https://github.com/prasadtalasila/MMTP/blob/master/Database/buses[1-5].sql. The information is in columns _src\_name_ and _dest\_name_. 
+  the existing code base can be branched into 'development'. The data file in csv format and JS code can be committed to extras/
+2. Complete the frontend of web application   
+3. Convert t-CSA algorithm to multi-criterion version (not to be done by Sushrut)   
+4. Convert the London MTA GTFS data into CSA compatible input format   
+5. Scraping for relevant data of trains delay information and railway track information   
 
-Week 1-3(Jan 15 - Feb 6): Study and select a realizable software architectural pattern to implement the multimodal trip planner and create necessary technical documents to aid implementation.
-
-Week 4-7(Feb 7 - Mar 7): Model driven developement of the applcation.
-
-Week 8-13(Mar 8 - Apr 25): Study and incorporate multicriterion optimization algorithms in the trip planner.
-
-Week 14-15(Apr 26 - Mar 3): Prepare and submit a report on the implementation and deployment of the trip planner along with the optimization algorithms analyzed and used in the application.
-
-
-
-### Week Schedule
-
-Dedicate 6 hours to this work on daily basis 
-
-Meeting with Supervisor every Tuesday (2pm to 3pm) 
-
-Group meeting every Thursday (5pm to 6pm)
-
-Post progress status on the git hub repository every Saturday 
